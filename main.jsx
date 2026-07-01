@@ -1,3 +1,30 @@
 export default function App() {
-  return <h1>Teste</h1>;
+  return (
+    <div
+      style={{
+        display: "flex",
+        justifyContent: "center",
+        alignItems: "center",
+        minHeight: "100vh",
+        background: "#111827",
+      }}
+    >
+      <button
+        style={{
+          padding: "14px 28px",
+          border: "none",
+          borderRadius: "999px",
+          background: "linear-gradient(135deg, #8b5cf6, #ec4899)",
+          color: "#fff",
+          fontSize: "1rem",
+          fontWeight: "700",
+          cursor: "pointer",
+          boxShadow: "0 10px 25px rgba(236, 72, 153, 0.35)",
+          transition: "transform 0.2s ease",
+        }}
+      >
+        Botão especial
+      </button>
+    </div>
+  );
 }
