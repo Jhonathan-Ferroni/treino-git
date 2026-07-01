@@ -14,7 +14,7 @@ export default function App() {
           padding: "14px 28px",
           border: "none",
           borderRadius: "999px",
-          background: "linear-gradient(135deg, #000000, #ff0080)",
+          background: "linear-gradient(135deg, #00ff40, #ffffff)",
           color: "#fff",
           fontSize: "1rem",
           fontWeight: "700",
