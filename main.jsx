@@ -14,12 +14,12 @@ export default function App() {
           padding: "14px 28px",
           border: "none",
           borderRadius: "999px",
-          background: "linear-gradient(135deg, #8b5cf6, #ec4899)",
+          background: "linear-gradient(135deg, #00ff40, #ffffff)",
           color: "#fff",
           fontSize: "1rem",
           fontWeight: "700",
           cursor: "pointer",
-          boxShadow: "0 10px 25px rgba(236, 72, 153, 0.35)",
+          boxShadow: "0 10px 25px rgba(255, 255, 255, 0.35)",
           transition: "transform 0.2s ease",
         }}
       >
